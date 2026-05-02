@@ -1,0 +1,32 @@
+{
+  "name": "session-teleport",
+  "version": "1.0.0",
+  "description": "The 'Save Button' missing from Claude Code — teleport your session context across conversations",
+  "main": "dist/server.js",
+  "bin": {
+    "session-teleport": "dist/server.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/server.js",
+    "dev": "ts-node src/server.ts"
+  },
+  "keywords": [
+    "claude",
+    "mcp",
+    "session",
+    "context",
+    "snapshot",
+    "teleport"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.1",
+    "zod": "^3.24.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.7.0",
+    "ts-node": "^10.9.0"
+  }
+}
